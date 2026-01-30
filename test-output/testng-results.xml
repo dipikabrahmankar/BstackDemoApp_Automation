@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-28T20:12:13 IST" name="Default suite" finished-at="2026-01-28T20:12:50 IST" duration-ms="36614">
+    <groups>
+    </groups>
+    <test started-at="2026-01-28T20:12:13 IST" name="Default test" finished-at="2026-01-28T20:12:50 IST" duration-ms="36614">
+      <class name="com.Bstackdemo.tests.CheckoutTest">
+        <test-method is-config="true" signature="startReport()[pri:0, instance:com.Bstackdemo.tests.CheckoutTest@9d5509a]" started-at="2026-01-28T20:12:13 IST" name="startReport" finished-at="2026-01-28T20:12:13 IST" duration-ms="457" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startReport -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.Bstackdemo.tests.CheckoutTest@9d5509a]" started-at="2026-01-28T20:12:13 IST" name="setUp" finished-at="2026-01-28T20:12:27 IST" duration-ms="14131" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.Bstackdemo.tests.CheckoutTest.TC_007_checkoutWithValidDetails()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC_007_checkoutWithValidDetails()[pri:5, instance:com.Bstackdemo.tests.CheckoutTest@9d5509a]" started-at="2026-01-28T20:12:27 IST" name="TC_007_checkoutWithValidDetails" finished-at="2026-01-28T20:12:34 IST" duration-ms="6719" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_007_checkoutWithValidDetails -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.Bstackdemo.tests.CheckoutTest@9d5509a]" started-at="2026-01-28T20:12:34 IST" name="tearDown" finished-at="2026-01-28T20:12:36 IST" duration-ms="2194" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC_007_checkoutWithValidDetails status=SUCCESS method=CheckoutTest.TC_007_checkoutWithValidDetails()[pri:5, instance:com.Bstackdemo.tests.CheckoutTest@9d5509a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:com.Bstackdemo.tests.CheckoutTest@9d5509a]" started-at="2026-01-28T20:12:36 IST" name="setUp" finished-at="2026-01-28T20:12:45 IST" duration-ms="9102" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.Bstackdemo.tests.CheckoutTest.TC_008_checkoutWithoutCartItem()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="TC_008_checkoutWithoutCartItem()[pri:6, instance:com.Bstackdemo.tests.CheckoutTest@9d5509a]" started-at="2026-01-28T20:12:45 IST" name="TC_008_checkoutWithoutCartItem" finished-at="2026-01-28T20:12:49 IST" duration-ms="3799" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC_008_checkoutWithoutCartItem -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:com.Bstackdemo.tests.CheckoutTest@9d5509a]" started-at="2026-01-28T20:12:49 IST" name="tearDown" finished-at="2026-01-28T20:12:50 IST" duration-ms="608" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=TC_008_checkoutWithoutCartItem status=SUCCESS method=CheckoutTest.TC_008_checkoutWithoutCartItem()[pri:6, instance:com.Bstackdemo.tests.CheckoutTest@9d5509a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="endReport()[pri:0, instance:com.Bstackdemo.tests.CheckoutTest@9d5509a]" started-at="2026-01-28T20:12:50 IST" name="endReport" finished-at="2026-01-28T20:12:50 IST" duration-ms="468" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endReport -->
+      </class> <!-- com.Bstackdemo.tests.CheckoutTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

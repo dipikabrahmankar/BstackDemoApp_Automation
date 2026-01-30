@@ -1,0 +1,8 @@
+com\Bstackdemo\pages\CartPage.class
+com\Bstackdemo\utilities\WebDriverFactory.class
+com\Bstackdemo\utilities\WaitUtils.class
+com\Bstackdemo\pages\LoginPage.class
+com\Bstackdemo\pages\ProductPage.class
+com\Bstackdemo\pages\CheckoutPage.class
+com\Bstackdemo\utilities\ConfigReader.class
+com\Bstackdemo\utilities\ScreenshotUtil.class

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<suite name="BStack Demo Automation Suite" verbose="1" parallel="false">
+
+    <test name="E2E Tests">
+        <classes>
+
+            <!-- Login Tests -->
+            <class name="com.Bstackdemo.tests.LoginTest"/>
+
+            <!-- Add to Cart Tests -->
+            <class name="com.Bstackdemo.tests.AddToCartTest"/>
+
+            <!-- Checkout Tests -->
+            <class name="com.Bstackdemo.tests.CheckoutTest"/>
+
+        </classes>
+    </test>
+
+</suite>

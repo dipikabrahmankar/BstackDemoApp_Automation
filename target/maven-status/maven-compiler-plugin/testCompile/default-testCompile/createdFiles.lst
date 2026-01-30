@@ -1,0 +1,5 @@
+com\Bstackdemo\tests\AddToCartTest.class
+com\Bstackdemo\base\BaseTest.class
+com\Bstackdemo\tests\CheckoutTest.class
+com\Bstackdemo\reports\ExtentReportManager.class
+com\Bstackdemo\tests\LoginTest.class
